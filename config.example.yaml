@@ -1,0 +1,22 @@
+# Telegram Configuration
+telegram_token: "YOUR_TELEGRAM_BOT_TOKEN"
+telegram_chat_id: "YOUR_CHAT_ID"
+
+# App Configuration
+run_interval_seconds: 3600  # Run every hour
+peak_lookback_days: 100     # Look back 100 days for peak calculation
+
+# Moving Averages to track
+moving_averages: [5, 10, 20, 30]
+
+# Stock List to Monitor (Symbol: Name/Comment)
+stocks:
+  sh513050: "Example Stock 1"
+  sz159915: "Example Stock 2"
+
+# Manual Adjustments (Optional)
+# Used for correcting data discrepancies like splits not yet reflected in API
+# manual_adjustments:
+#   sh515450:
+#     split_date: "2025-11-12"
+#     factor: 3.0
